@@ -1,0 +1,2 @@
+# autonomous-evolutionary-reinforcement-learning-for-trading--aevolution-rl-
+**TITLE:** Autonomous Evolutionary Reinforcement Learning for Trading (AEvolution-RL)**DESCRIPTION:**  This project will develop an AI system that employs reinforcement learning (RL) with a self-reinforcing architecture. The AI will autonomously evolve its trading strategies by adapting neural network structures based on real-time market feedback, 
